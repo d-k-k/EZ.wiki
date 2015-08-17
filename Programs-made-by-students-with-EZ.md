@@ -1,3 +1,15 @@
+# Table of Contents
+* [2015 Spring]( #2015-spring )
+  * [Homework 1 Music Video] (#homework-1-instrument )
+  * [Homework 2 Choose Your Adventure] (#homework-2-choose-your-adventure )
+  * [Homework 3 Chicken Herder] (#homework-3-chicken-herder ) 
+* [2014 Fall]( #2014-fall )
+  * [Homework 1 Pong] (#homework-1-pong )
+  * [Homework 2 Script Parser] (#homework-2-script-parser )
+  * [Homework 3 Music Video] (#homework-3-music-video ) 
+
+
+
 # 2015 Spring
 
 ## Homework 1 Instrument
@@ -10,6 +22,34 @@
 [Team 1.1 Stringed Guitar(?)](https://www.youtube.com/watch?v=VBcyL6uR0TM&feature=youtu.be)  
 [Team 6.1 Electric Piano Ode](https://www.youtube.com/watch?v=C5lz283w9Fs)  
 [Team 2.2 Planets](https://www.youtube.com/watch?v=apMIAvPJWFc&feature=youtu.be)
+
+
+## Homework 2 Choose Your Adventure
+ [Team 5.6 The Temple](https://www.youtube.com/watch?v=JeG780Ba2Tk&feature=youtu.be)  
+ [Team 4.6 Totoro](https://www.youtube.com/watch?v=9F3ULsElBaU&feature=youtu.be)  
+ [Team 6.4 Alice](https://www.youtube.com/watch?v=k0txllXh7DA&feature=youtu.be)  
+ [Team 6.5 The Mission](https://www.youtube.com/watch?v=kh9cVeVguPg&feature=youtu.be)  
+ [Team 4.2 Aliens](https://www.youtube.com/watch?v=dDxXeYsx3sw&feature=youtu.be)  
+ [Team 3.5 Pokemon ](https://www.youtube.com/watch?v=yyoLM9mO5-A&feature=youtu.be)  
+ [Team 1.2 The Island](https://www.youtube.com/watch?v=aJ8FfGWalbw)  
+ [Team 5.3 The House](https://www.youtube.com/watch?v=fbs_V55PdtA&feature=youtube_gdata_player)  
+ [Team 5.4 The Cruise](https://www.youtube.com/watch?v=QnQok7G6GIk&feature=youtu.be)  
+ [Team 3.2 Escape](https://www.youtube.com/watch?v=WBXvEghBu-Y&feature=youtu.be)  
+ [Team 3.1 Pallet Town](https://www.youtube.com/watch?v=PLe4H1zYk0I&feature=youtu.be)  
+ [Team 4.3 Library](https://www.youtube.com/watch?v=_lwV1BfoHXo&feature=youtu.be)  
+
+
+## Homework 3 Chicken Herder
+ [Team 1.2 Freeform project: Who wants to be a millionaire?](https://www.youtube.com/watch?v=cTKhyw0FaZs)  
+ [Team 6.8](https://www.youtube.com/watch?v=bpXoYn5SS7I&feature=youtu.be)  
+ [Team 4.1](https://www.youtube.com/watch?v=BmNj1nKd-T8&feature=youtu.be)  
+ [Team 6.4](https://www.youtube.com/watch?v=Pub1qWMJGhY&feature=youtu.be)  
+ [Team 3.5](https://www.youtube.com/watch?v=hd1fBGEFxeM)  
+ [Team 2.2](https://www.youtube.com/watch?v=dxxnPC1-ogg&feature=youtu.be)  
+ [Team 5.2](https://www.youtube.com/watch?v=gTjimZ-fmAg&feature=youtu.be)  
+ [Team 5.4](https://www.youtube.com/watch?v=hHbt-KsVKhg&feature=youtu.be)  
+ [Team 1.1 Freeform Project: Tekken rock paper scissors](https://www.youtube.com/watch?v=2bfNvtC2lSw)  
+ [Team 4.3 Freeform Project: Recipe finder](https://www.youtube.com/watch?v=y6L5-zFa51g&feature=youtu.be)  
 
 
 # 2014 Fall
@@ -33,5 +73,4 @@
 [Sad Robot](https://www.youtube.com/watch?v=vT3JbCcj6Jc)  
 [A Space Oddity](https://www.youtube.com/watch?v=d6Ozb7QmwOM&feature=youtu.be)  
 [Smooth Criminal](https://www.youtube.com/watch?v=iRsXckWokFA)  
-
 
