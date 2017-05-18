@@ -1,13 +1,24 @@
 # Table of Contents
+* [2017 Fall]( #2017-spring)
 * [2016 Fall]( #2016-fall)
 * [2015 Spring]( #2015-spring )
-  * [Homework 1 Music Video] (#homework-1-instrument )
-  * [Homework 2 Choose Your Adventure] (#homework-2-choose-your-adventure )
-  * [Homework 3 Chicken Herder] (#homework-3-chicken-herder ) 
+  * [Homework 1 Music Video](#homework-1-instrument )
+  * [Homework 2 Choose Your Adventure](#homework-2-choose-your-adventure )
+  * [Homework 3 Chicken Herder](#homework-3-chicken-herder ) 
 * [2014 Fall]( #2014-fall )
-  * [Homework 1 Pong] (#homework-1-pong )
-  * [Homework 2 Script Parser] (#homework-2-script-parser )
-  * [Homework 3 Music Video] (#homework-3-music-video ) 
+  * [Homework 1 Pong](#homework-1-pong )
+  * [Homework 2 Script Parser](#homework-2-script-parser )
+  * [Homework 3 Music Video](#homework-3-music-video ) 
+
+# 2017 Spring
+
+[P3 Kit](https://www.youtube.com/watch?v=Zm2D7Xr8k0k)  
+[P3 Portal](https://www.youtube.com/watch?v=-Y0qxOP2eFI&feature=youtu.be)  
+[P3 Hungry Eddie](https://www.youtube.com/watch?v=Kk029e7Ucdc&feature=youtu.be)  
+[P3 World of War Tankz](https://www.youtube.com/watch?v=U1xXJ2DaE3A)  
+[P3 Tower Defense](https://www.youtube.com/watch?v=mt70mOx8uNI&feature=youtu.be)  
+[P3 Sprite Fight](https://www.youtube.com/watch?v=YDMEKyP4vlI&feature=youtu.be)  
+[P3 Elect](https://www.youtube.com/watch?v=RLlYbr4GywY&feature=youtu.be)  
 
 # 2016 Fall
 
