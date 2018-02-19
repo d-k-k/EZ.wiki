@@ -1,5 +1,6 @@
 # Table of Contents
-* [2017 Fall]( #2017-spring)
+* [2017 Fall]( #2017-fall)
+* [2017 Spring]( #2017-spring)
 * [2016 Fall]( #2016-fall)
 * [2015 Spring]( #2015-spring )
   * [Homework 1 Music Video](#homework-1-instrument )
@@ -9,6 +10,16 @@
   * [Homework 1 Pong](#homework-1-pong )
   * [Homework 2 Script Parser](#homework-2-script-parser )
   * [Homework 3 Music Video](#homework-3-music-video ) 
+
+# 2017 Fall
+
+[DDR](https://youtu.be/w-eRPPBwWTg)  
+[Flapping in the 90s](https://www.youtube.com/watch?v=T5O24ny0D0o)  
+[Agar.io Clone](https://youtu.be/7lx8PrkpHqQ)  
+[Extraterrestrial Onslaught](https://youtu.be/dyJGDoPt43U)  
+[Duck Hunt](https://youtu.be/39wfSgih-g4)  
+[Polished](https://youtu.be/e_VkCDFc3X8)  
+[Tron](https://youtu.be/0BcU6qWQB54)  
 
 # 2017 Spring
 
