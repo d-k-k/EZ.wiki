@@ -15,14 +15,14 @@
 
 # 2018 Spring
 
-[P3 Website Builder](https://youtu.be/84MK_ZmA8VM) 
-[P3 Final Souls](https://youtu.be/FTQ6yfNt9nA) 
-[P3 I Drift](https://youtu.be/pgD2VjapocM) 
-[P3 UFO Refuel](https://youtu.be/4UJZ-iGPi2s) 
-[P3 Cave Escape](https://youtu.be/zIRMmzQzEjc) 
-[P2 Robot Escape](https://youtu.be/lzPwxiDu4yo) 
-[P2 Don't Be Crab Meat](https://youtu.be/SFSx-RMt7NQ) 
-[P2 Blink](https://youtu.be/LNtJPjVFHrk) 
+[P3 Website Builder](https://youtu.be/84MK_ZmA8VM)  
+[P3 Final Souls](https://youtu.be/FTQ6yfNt9nA)  
+[P3 I Drift](https://youtu.be/pgD2VjapocM)  
+[P3 UFO Refuel](https://youtu.be/4UJZ-iGPi2s)  
+[P3 Cave Escape](https://youtu.be/zIRMmzQzEjc)  
+[P2 Robot Escape](https://youtu.be/lzPwxiDu4yo)  
+[P2 Don't Be Crab Meat](https://youtu.be/SFSx-RMt7NQ)  
+[P2 Blink](https://youtu.be/LNtJPjVFHrk)  
 
 # 2017 Fall
 
