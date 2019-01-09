@@ -16,12 +16,12 @@
 
 # 2018 Fall
 
-[Metal Gear](https://youtu.be/Jr6jgQwBP10)
-[Korean Alphabet](https://youtu.be/oYOGqCsWlYM?t=54)
-[Bomber Man](https://www.youtube.com/watch?v=Az70m4X7Eu8&t=57s)
-[RPG Knight](https://youtu.be/C-bpv4Kh5Bo)
-[Flappy Bird](https://youtu.be/JLCzOWP5ALw)
-[Pac Man](https://youtu.be/6wFyOii5fnU)
+[Metal Gear](https://youtu.be/Jr6jgQwBP10)  
+[Korean Alphabet](https://youtu.be/oYOGqCsWlYM?t=54)  
+[Bomber Man](https://www.youtube.com/watch?v=Az70m4X7Eu8&t=57s)  
+[RPG Knight](https://youtu.be/C-bpv4Kh5Bo)  
+[Flappy Bird](https://youtu.be/JLCzOWP5ALw)  
+[Pac Man](https://youtu.be/6wFyOii5fnU)  
 
 # 2018 Spring
 
