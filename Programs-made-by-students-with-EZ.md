@@ -20,7 +20,9 @@
 
 [Project 2, Police Action Hammer](https://www.youtube.com/watch?v=8rfxJcHpJso&feature=youtu.be
 )  
-[Project 1, Escape The Fire](https://www.youtube.com/watch?v=AUuPcd-nR8A&feature=youtu.be)
+[Project 1, Escape The Fire](https://www.youtube.com/watch?v=AUuPcd-nR8A&feature=youtu.be)  
+[Bird Box](https://youtu.be/GoN5U4aqLLM) (Made by professor as a demo)  
+
 
 # 2018 Fall
 
