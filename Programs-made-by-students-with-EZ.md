@@ -18,6 +18,8 @@
 
 # 2019 Fall
 
+[Project 3, Police Action Hammer 2 Cutscene Intro](https://www.youtube.com/watch?v=6OF2L9InHzo)  
+[Project 3, Police Action Hammer 2](https://www.youtube.com/watch?v=2dWt1h8CLWo)  
 [Project 2, Police Action Hammer](https://www.youtube.com/watch?v=8rfxJcHpJso&feature=youtu.be
 )  
 [Project 1, Escape The Fire](https://www.youtube.com/watch?v=AUuPcd-nR8A&feature=youtu.be)  
